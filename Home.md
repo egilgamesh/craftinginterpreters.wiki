@@ -1,0 +1,336 @@
+Some brave readers are implementing Lox (or variants thereof) and are making them open source. Particularly brave readers are porting it to other languages.
+
+Are you porting jlox or clox to another language? Feel free to add it to this page!
+
+# Lox
+
+* [benhoyt/loxlox](https://github.com/benhoyt/loxlox) ([article](https://benhoyt.com/writings/loxlox/))
+* [mtso/lox](https://github.com/mtso/lox)
+
+# C
+
+* [zlliang/clox](https://github.com/zlliang/clox)
+* [CabooseLang/Caboose](https://github.com/CabooseLang/Caboose)
+* [calebschoepp/nqq](https://github.com/calebschoepp/nqq) ([article](https://calebschoepp.com/blog/2020/adding-a-list-data-type-to-lox/))
+* [ghost-language/cghost](https://github.com/ghost-language/cghost)
+* [jalalmostafa/clox](https://github.com/jalalmostafa/clox)
+* [Jason2605/Dictu](https://github.com/Jason2605/Dictu)
+* [valkarias/PCrap](https://github.com/valkarias/PCrap)
+* [KOREAN139/clox](https://github.com/KOREAN139/clox)
+* [nicdard/loxs](https://github.com/nicdard/loxs)
+* [moria-world/emo](https://github.com/moria-world/emo)
+* [tinwe6/loxi](https://github.com/tinwe6/loxi)
+* [victorgomes/loxvm](https://github.com/victorgomes/loxvm)
+* [wy3/lox](https://github.com/wy3/lox)
+* [ImTouchk/CLox](https://github.com/ImTouchk/CLox)
+* [baioc/clox](https://github.com/baioc/clox) (bytecode)
+
+# C++
+
+* [aakshintala/cpplox](https://github.com/aakshintala/cpplox) (Interpreter only in C++17 with Variants instead of visitor)
+* [aggsol/lox-simple](https://gitlab.com/aggsol/lox-simple)
+* [ASMlover/loxcc](https://github.com/ASMlover/loxcc) (interpreter & bytecode)
+* [calebkoy/cplox](https://github.com/calebkoy/cplox) (source-to-bytecode compiler and interpreter, without native functions)
+* [chanryu/cloxx](https://github.com/chanryu/cloxx) (interpreter + mark-and-sweep garbage collector)
+* [codingpotato/Lox-modern-cpp](https://github.com/codingpotato/Lox-modern-cpp) (bytecode)
+* [flyingalex/cpp_lox](https://github.com/flyingalex/cpp_lox)(interpreter)
+* [hashemi/cloxpp](https://github.com/hashemi/cloxpp) (bytecode)
+* [Jeff-Mott-OR/cpplox](https://github.com/Jeff-Mott-OR/cpplox)
+* [mspraggs/loxx](https://github.com/mspraggs/loxx)
+* [pkusensei/clox](https://github.com/pkusensei/clox) (bytecode)
+* [rkirsling/cclox](https://github.com/rkirsling/cclox)
+* [spraza/lox-cpp](https://github.com/spraza/lox-cpp)
+* [the-lambda-way/CppLox](https://github.com/the-lambda-way/CppLox) (interpreter)
+* [ThorNielsen/loxint](https://github.com/ThorNielsen/loxint)
+* [TobiPristupin/lox](https://github.com/TobiPristupin/lox) (Interpreter + some extra features)
+* [veera-sivarajan/lang0](https://github.com/veera-sivarajan/lang0) (Interpreter with Lists and Lambdas)
+* [asakidaisuke/levi](https://github.com/asakidaisuke/levi)
+
+# C#
+
+* [ByronMayne/LoxSharp](https://github.com/ByronMayne/LoxSharp)
+* [collenirwin/Loxish](https://github.com/collenirwin/Loxish)
+* [drewbanas/cloxcs](https://github.com/drewbanas/cloxcs) (bytecode)
+* [drewbanas/jloxcs](https://github.com/drewbanas/jloxcs)
+* [h2oboi89/lox](https://github.com/h2oboi89/lox)
+* [JasperDre/CSLox](https://github.com/JasperDre/Scripting-language-interpreter)
+* [jonnyboyC/cs-Lox](https://github.com/jonnyboyC/cs-Lox)
+* [LoxScript](https://github.com/ZaneDubya/LoxScript)
+* [MadHed/lox.net](https://github.com/MadHed/lox.net)
+* [mrahhal/CSharpLox](https://github.com/mrahhal/CSharpLox)
+* [Nyhilo/NovaLox](https://github.com/Nyhilo/NovaLox)
+* [perlang-org/perlang](https://github.com/perlang-org/perlang) (Lox-based language with (inferred and explicit) static typing support. Web page is at https://perlang.org
+* [perlun/cslox](https://github.com/perlun/cslox) (incomplete)
+* [richsoft/CsLox](https://github.com/richsoft/CsLox)
+* [shasta9/nlox](https://github.com/shasta9/nlox)
+* [SirCxyrtyx/cslox](https://github.com/SirCxyrtyx/cslox)
+* [stevehalliwell/ulox-work](https://github.com/stevehalliwell/ulox-work) (Both Tree-Walking and ByteCode interpreter inside Unity Game Engine.)
+* [tslater2006/Gravlox](https://github.com/tslater2006/Gravlox)
+* [NoahBPeterson/csLox](https://github.com/NoahBPeterson/csLox) (Interpreter with demo)
+
+# Ceylon
+
+* [heimp/ceylox](https://github.com/heimp/ceylox)
+* [leomindez/celox](https://github.com/leomindez/celox)
+
+# Clojure
+
+* [ceronman/cloxure](https://github.com/ceronman/cloxure)
+
+# Common Lisp
+
+* [albertoeaf/cl-lox](https://github.com/AlbertoEAF/cl-lox)
+
+# Crystal
+
+* [dorianmariefr/crlox](https://github.com/dorianmariefr/crlox)
+* [rebeccabuckingham/crystal-craftinginterpreters](https://github.com/rebeccabuckingham/crystal-craftinginterpreters)
+* [sauer2/crystalline-lox](https://github.com/sauer2/crystalline-lox)
+
+# D
+
+* [lmbarros/Deelox](https://github.com/lmbarros/Deelox)
+
+# Dart
+
+* [adeys/dlox](https://github.com/adeys/dlox)
+* [rkirsling/dlox](https://github.com/rkirsling/dlox)
+* [sma/lox](https://github.com/sma/lox)
+* [BertrandBev/dlox](https://github.com/BertrandBev/dlox) bytecode VM with a neat little [online playground](https://bertrandbev.github.io/dlox/)
+* [definev/dlox](https://github.com/definev/dlox)
+
+# Delphi
+
+* [bru32/PLOX](https://github.com/bru32/PLOX) (scanner)
+* [MarcelloMello/clox](https://github.com/marcelomelofreitas/lox) (bytecode)
+* [MarcelloMello/jlox](https://github.com/marcelomelofreitas/lox-pascal) (interpreter)
+
+# Dictu
+
+* [Jason2605/Dulox](https://github.com/Jason2605/Dulox)
+
+# Elixir
+
+* [guilhermeleobas/elox](https://github.com/guilhermeleobas/elox)
+* [shritesh/ex_lox](https://github.com/shritesh/ex_lox)
+
+# Erlang
+
+* [colefichter/lox](https://github.com/colefichter/lox)
+
+# Fortran
+
+* [awvwgk/flox](https://github.com/awvwgk/flox) (interpreter)
+
+# F#
+
+* [jmonasterio/flox_sharp_interpreter](https://github.com/jmonasterio/flox_sharp_interpreter)
+
+# Free Pascal
+
+* [JulStrat/loxip](https://github.com/JulStrat/loxip) (interpreter - work in progress)
+* [jdehaan2014/fplox](https://github.com/jdehaan2014/fplox) (bytecode virtual machine)
+
+# Go
+
+* [aliwalker/golox](https://github.com/aliwalker/golox)
+* [dabbertorres/golox](https://github.com/dabbertorres/golox)
+* [goropikari/golox](https://github.com/goropikari/golox) (interpreter)
+* [jfourkiotis/golox](https://github.com/jfourkiotis/golox)
+* [marcopacini/go-lox](https://github.com/marcopacini/go-lox)
+* [mohitranka/golox](https://github.com/mohitranka/golox)
+* [paulja/glox](https://github.com/paulja/glox)
+* [pravj/glox](https://github.com/pravj/glox)
+* [Roderland/glox](https://github.com/Roderland/glox) (Interpreter)
+* [Shri333/golox](https://github.com/Shri333/golox) (interpreter)
+* [nanmu42/bluelox](https://github.com/nanmu42/bluelox) (and [an online playground in WASM](https://lox.nanmu.me/en/))
+
+# Hack
+
+* [kvkenyon/hack-lox](https://github.com/kvkenyon/hack-lox)
+
+# Haskell
+
+* [ccntrq/loxomotive](https://github.com/ccntrq/loxomotive)
+* [Thomas-Neill/hlox](https://github.com/Thomas-Neill/hlox)
+
+# Haxe
+
+* [wartman/HxLox](https://github.com/wartman/HxLox)
+
+# Java
+
+* [AmrDeveloper/Tank](https://github.com/AmrDeveloper/Tank) 
+* [BlinkLang/BlinkLang](https://github.com/BlinkLang/BlinkLang) 
+* [caique/jlox](https://github.com/caique/jlox)
+* [Dandigit/pl-projects/jlox](https://github.com/Dandigit/pl-projects/tree/master/jlox)
+* [fsacer/FailLang](https://github.com/fsacer/FailLang)
+* [Geert-Guldentops/jlox](https://github.com/geertguldentops/jlox)
+* [JasperDre/JLox](https://github.com/JasperDre/Scripting-language-interpreter)
+* [jbduncan/jlox](https://github.com/jbduncan/jlox)
+* [lucaspolo/jlox](https://github.com/lucaspolo/jlox)
+* [nicdard/loxs](https://github.com/nicdard/loxs) 
+* [perlun/jlox](https://github.com/perlun/jlox) (incomplete)
+* [SayedHajaj/DrawLang](https://github.com/sayedhajaj/Drawlang) ([article](https://sayedhajaj.com/posts/announcing%20draw%20lang))
+* [vighneshq/jlox](https://github.com/vighneshq/jlox)
+* [Roderland/lox](https://github.com/Roderland/lox) (Interpreter)
+
+# JavaScript
+
+* [brandly/lox.js](https://github.com/brandly/lox.js)
+* [danman113/YALI.js](https://github.com/danman113/YALI.js)
+* [davidhfriedman/jslox](https://github.com/davidhfriedman/jslox)
+
+# Julia
+
+* [GitLab:Natrium729/lox.jl](https://gitlab.com/Natrium729/lox.jl) (interpreter)
+* [nathanleiby/jlox](https://github.com/nathanleiby/jlox) (interpreter)
+
+# Kotlin
+
+* [anellie/klox](https://github.com/anellie/klox),
+* [DichotoMe/klox](https://github.com/DichotoMe/KLox-language)
+* [felipesabino/lox-kotlin](https://github.com/felipesabino/lox-kotlin),
+* [GraydenH/klox](https://github.com/GraydenH/klox),
+* [itskola/lox-kotlin](https://github.com/itskola/lox-kotlin)
+* [mhashim6/klox](https://github.com/mhashim6/klox),
+* [pin3da/CraftingInterpreters](https://github.com/pin3da/CraftingInterpreters) (interpreter)
+* [Sharparam/klox](https://github.com/Sharparam/klox), 
+* [HallofFamer/ktlox](https://github.com/HallofFamer/KtLox),
+* [mrjameshamilton/klox](https://github.com/mrjameshamilton/klox) (A Kotlin implementation of lox with a JVM backend built using ProGuardCORE)
+* [cybergrouch/klox](https://github.com/cybergrouch/klox)
+
+# Lua
+
+* [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
+
+# Nim
+
+* [cabhishek/nimlox](https://github.com/cabhishek/nimlox)
+* [nc-x/crafty](https://github.com/nc-x/crafty)
+* [nocturn9x/japl](https://github.com/nocturn9x/japl) (bytecode)
+
+# OCaml
+
+* [ludwigpacifici/saumon](https://github.com/ludwigpacifici/saumon)
+* [samarthkishor/ocamlox](https://github.com/samarthkishor/crafting-interpreters) (interpreter)
+* [tjammer/olox](https://github.com/tjammer/olox)
+
+# Perl
+
+* [ccntrq/plox](https://github.com/ccntrq/plox) (incomplete)
+* [dnmfarrell/Perl-Lox](https://github.com/dnmfarrell/Perl-Lox) (interpreter)
+
+# PHP
+
+* [minirop/plox](https://github.com/minirop/plox)
+
+# Python
+
+* [1Hibiki1/locks-py](https://github.com/1Hibiki1/locks-py)
+* [yashrathi-git/loxscript](https://github.com/yashrathi-git/loxscript)
+* [BolunThompson/pylox](https://github.com/BolunThompson/PyLox)
+* [Esamanoaz/plox](https://github.com/Esamanoaz/plox) (interpreter)
+* [iechevarria/pylox](https://github.com/iechevarria/pylox)
+* [JHonaker/pylox](https://github.com/JHonaker/pylox)
+* [kathleenbanawa/pylox](https://github.com/kathleenbanawa/pylox)
+* [kinshukk/pyterpreter](https://github.com/kinshukk/pyterpreter)
+* [mjx/pylox](https://github.com/marcjourneux/pylox)
+* [moreati/pylox](https://github.com/moreati/pylox)
+* [nocturn9x/japl](https://github.com/nocturn9x/japl)
+* [nwxnk/plox](https://github.com/nwxnk/plox)
+* [RoelAdriaans/yaplox](https://github.com/RoelAdriaans/yaplox)
+* [selectnull/pylox](https://github.com/selectnull/pylox)
+* [ronsh909/pylox](https://github.com/ronsh909/Pylox-Interpreter) (interpreter)
+* [justnat3/pox](https://github.com/justnat3/pox)
+* [mulhod/pylox](https://github.com/mulhod/pylox)
+
+# Racket
+* [micahcantor/racket-lox](https://github.com/micahcantor/racket-lox)
+
+# Ruby
+
+* [ArminKleinert/SlowLox](https://github.com/ArminKleinert/SlowLox),
+* [LevitatingBusinessMan/rulox](https://github.com/LevitatingBusinessMan/rulox) (interpreter)
+* [perlun/cslox](https://github.com/perlun/cslox/blob/master/scripts/generate_ast_classes.rb) (Ruby conversion of the AstGenerator Java class from jlox),
+* [Famished-tiger/loxxy](https://github.com/famished-tiger/loxxy) (Passes `jlox` test suite and executes `lox.lox` flawlessly)
+
+# Rust
+
+* [AaronStGeorge/cat-lox](https://github.com/AaronStGeorge/cat-lox)
+* [adambiltcliffe/rlox](https://github.com/adambiltcliffe/rlox) (bytecode)
+* [alisww/lax](https://github.com/alisww/lax)
+* [anellie/cloxrs](https://github.com/anellie/cloxrs) (bytecode)
+* [brightly-salty/rox](https://github.com/brightly-salty/rox/tree/master) (interpreter)
+* [darksecond/lox](https://github.com/darksecond/lox) (bytecode)
+* [Harmful-Alchemist/rilox](https://github.com/Harmful-Alchemist/rilox) (interpreter)
+* [HarveyHunt/loxr](https://github.com/HarveyHunt/loxr)
+* [jeschkies/lox-rs](https://github.com/jeschkies/lox-rs) (interpreter)
+* [jonnyboyC/spacelox](https://github.com/jonnyboyC/spacelox)
+* [Lapz/rox](https://github.com/Lapz/tox)
+* [LevitatingBusinessMan/Loxidation](https://github.com/LevitatingBusinessMan/Loxidation) (bytecode)
+* [mariosangiorgio/rulox](https://github.com/mariosangiorgio/rulox)
+* [mayhewj/lox](https://github.com/mayhewj/lox)
+* [mchlrhw/loxide](https://github.com/mchlrhw/loxide) (interpreter)
+* [nt591/lox-rust](https://github.com/nt591/lox-rust) (bytecode)
+* [radogost/rlox](https://github.com/radogost/rlox) (interpreter)
+* [rctcwyvrn/rlox](https://github.com/rctcwyvrn/rlox) (bytecode)
+* [rodaine/rlox](https://github.com/rodaine/rlox)
+* [sasurau4/lox-rust](https://github.com/sasurau4/lox-rust) (interpreter)
+* [silmeth/yarli](https://github.com/silmeth/yarli)
+* [toyboot4e/loxrs](https://github.com/toyboot4e/loxrs) (interpreter)
+* [tdp2110/crafting-interpreters-rs](https://github.com/tdp2110/crafting-interpreters-rs) (interpreter/bytecode)
+* [trevarj/roxt](https://github.com/trevarj/roxt) (interpreter/bytecode)
+* [yanchith/relox](https://github.com/yanchith/relox)
+* [glella/lako](https://github.com/glella/lako)
+* [ceronman/loxido](https://github.com/ceronman/loxido) (bytecode)
+* [rami3l/dolores](https://github.com/rami3l/dolores) (interpreter)
+* [diegofreijo/rlox-vm](https://github.com/diegofreijo/rlox-vm) (bytecode)
+
+# Scala
+
+* [bencwallace/slox](https://github.com/bencwallace/slox)
+
+# Scheme
+
+* [harryposner/schlox](https://github.com/harryposner/schlox)
+
+# Spark
+
+* [aeszter/lox-spark](https://github.com/aeszter/lox-spark)
+
+# Swift 
+
+* [alexito4/slox](https://github.com/alexito4/slox)
+* [eirikvaa/slox](https://github.com/eirikvaa/slox)
+* [danielctull/slox](https://github.com/danielctull/lox)
+* [hashemi/bslox](https://github.com/hashemi/bslox) (bytecode)
+* [hashemi/slox](https://github.com/hashemi/slox)
+* [heckj/slox](https://github.com/heckj/slox)
+* [SwampThingTom/swift-lox](https://github.com/SwampThingTom/swift-lox)
+* [woolsweater/slox](https://github.com/woolsweater/slox)
+
+
+# TypeScript
+
+* [zlliang/tslox](https://github.com/zlliang/tslox) (interpreter)
+* [berkio3x/ferrous](https://github.com/berkio3x/ferrous) (interpreter)
+* [jeroenptrs/tslox](https://github.com/jeroenptrs/tslox)
+* [quantomistro/lox.ts](https://github.com/quantomistro/lox.ts)
+* [mtso/lox](https://github.com/mtso/lox) (tree-walk interpreter)
+* [golergka/ts-lox](https://github.com/golergka/ts-lox) (tree-walk interpreter)
+* [williamsk91/tslox](https://github.com/williamsk91/tslox) (interpreter)
+* [aadonkeyz/jslox](https://github.com/aadonkeyz/jslox) (web playground)
+* [DavidTimms/loxdown](https://github.com/DavidTimms/loxdown) (interpreter with static type system and web playground)
+
+
+# Wren
+
+* [CodogoFreddie/wlox](https://github.com/CodogoFreddie/wlox)
+
+# Zig
+
+* [jmonasterio/zlox_zig_interpreter](https://github.com/jmonasterio/zlox_zig_interpreter)
+* [jwmerrill/zig-lox](https://github.com/jwmerrill/zig-lox/) (bytecode)
+* [raulgrell/zox](https://github.com/raulgrell/zox) (bytecode)
+* [nathanleiby/zlox](https://github.com/nathanleiby/zlox) (bytecode)
